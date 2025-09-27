@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+header { background: #4CAF50; padding: 10px; color: white; display: flex; justify-content: space-between; align-items: center; }
+header nav a { margin: 0 10px; color: white; text-decoration: none; }
+.landing { text-align: center; padding: 50px; background: url('https://via.placeholder.com/1200x400') no-repeat center/cover; color: white; }
+.product-grid { display: flex; gap: 20px; flex-wrap: wrap; }
+.plant-card { border: 1px solid #ccc; padding: 10px; width: 150px; text-align: center; }
+.cart-item { display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #ccc; padding: 10px 0; }
+button { cursor: pointer; padding: 5px 10px; margin: 5px; }
